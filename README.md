@@ -2,8 +2,6 @@
 
 A tiny pipeline builder for messy text. Paste a list, stack a few steps — trim, dedupe, sort, reformat — and watch the result update live on the right. It handles the kind of cleanup jobs that are too small for a spreadsheet and too annoying to do by hand.
 
-**Play:** https://shimrana00-ux.github.io/workflow-builder/
-
 ![Visual Workflow Builder demo](demo.svg)
 
 ## What it does
